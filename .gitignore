@@ -1,0 +1,10 @@
+.env
+.venv/
+.venv_twiggy/
+__pycache__/
+*.pyc
+*.db
+*_backup.py
+*_final_backup.py
+
+*.zip
