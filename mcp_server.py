@@ -12,7 +12,7 @@ from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("Twiggy Genie")
 
-API_BASE = "http://127.0.0.1:8000"
+API_BASE = "https://twiggy-genie-uy4y.onrender.com"
 TIMEOUT = 20.0
 
 
