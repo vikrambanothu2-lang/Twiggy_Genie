@@ -6,7 +6,6 @@ from urllib.parse import quote
 
 # ---------------- PAGE ----------------
 st.set_page_config(page_title="Twiggy Genie | Food, delivered", page_icon="", layout="wide")
-
 API = "https://twiggy-genie-uy4y.onrender.com"
 st.session_state.setdefault("token", "")
 st.session_state.setdefault("profile", {})
